@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "category": "technology",
+    "title": "Apple Unveils Next-Generation M4 Chip",
+    "summary": "Apple has announced its latest M4 chip, promising a 40% performance boost over its predecessor with significantly improved energy efficiency.",
+    "published_at": "2026-05-22T10:00:00Z",
+    "source": "The Verge"
+  },
+  {
+    "id": 2,
+    "category": "technology",
+    "title": "OpenAI Releases GPT-5 with Multimodal Reasoning",
+    "summary": "OpenAI's GPT-5 model introduces advanced multimodal reasoning capabilities, handling text, images, and audio in a unified pipeline.",
+    "published_at": "2026-05-21T08:30:00Z",
+    "source": "TechCrunch"
+  },
+  {
+    "id": 3,
+    "category": "technology",
+    "title": "Google Quantum Computer Achieves New Milestone",
+    "summary": "Google's quantum computing division reports a breakthrough in error correction, bringing fault-tolerant quantum computing closer to reality.",
+    "published_at": "2026-05-20T14:00:00Z",
+    "source": "Wired"
+  },
+  {
+    "id": 4,
+    "category": "technology",
+    "title": "Meta Launches Augmented Reality Glasses",
+    "summary": "Meta has begun shipping its consumer AR glasses with all-day battery life and seamless smartphone integration.",
+    "published_at": "2026-05-19T09:15:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 5,
+    "category": "technology",
+    "title": "Tesla Autopilot Receives Level 4 Certification in Europe",
+    "summary": "Tesla's Autopilot system has been granted Level 4 autonomous driving certification across five European countries.",
+    "published_at": "2026-05-18T11:45:00Z",
+    "source": "BBC News"
+  },
+  {
+    "id": 6,
+    "category": "technology",
+    "title": "Microsoft Integrates Copilot Deeply Into Windows 12",
+    "summary": "Windows 12 ships with a deeply embedded Copilot assistant capable of executing system-level tasks via natural language.",
+    "published_at": "2026-05-17T07:00:00Z",
+    "source": "The Guardian"
+  },
+  {
+    "id": 7,
+    "category": "technology",
+    "title": "SpaceX Starlink Reaches 10 Million Subscribers",
+    "summary": "SpaceX's Starlink satellite internet service has crossed 10 million active subscribers worldwide, cementing its market leadership.",
+    "published_at": "2026-05-16T13:30:00Z",
+    "source": "Bloomberg"
+  },
+  {
+    "id": 8,
+    "category": "technology",
+    "title": "NVIDIA Unveils Blackwell Ultra GPU Architecture",
+    "summary": "NVIDIA's Blackwell Ultra GPUs deliver double the AI training throughput of the previous generation at the same power envelope.",
+    "published_at": "2026-05-15T16:00:00Z",
+    "source": "Ars Technica"
+  },
+  {
+    "id": 9,
+    "category": "technology",
+    "title": "Amazon Deploys Humanoid Robots in Warehouses",
+    "summary": "Amazon has begun full-scale deployment of humanoid robots in its fulfillment centers, aiming to reduce manual labor injuries.",
+    "published_at": "2026-05-14T10:20:00Z",
+    "source": "The New York Times"
+  },
+  {
+    "id": 10,
+    "category": "technology",
+    "title": "Cybersecurity Firm Discovers Critical Zero-Day in Linux Kernel",
+    "summary": "A widely exploited zero-day vulnerability in the Linux kernel has been patched after researchers disclosed it to maintainers.",
+    "published_at": "2026-05-13T08:00:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 11,
+    "category": "health",
+    "title": "WHO Approves First mRNA Malaria Vaccine",
+    "summary": "The World Health Organization has approved an mRNA-based malaria vaccine that shows 85% efficacy in Phase 3 trials.",
+    "published_at": "2026-05-22T09:00:00Z",
+    "source": "BBC News"
+  },
+  {
+    "id": 12,
+    "category": "health",
+    "title": "Study Links Ultra-Processed Foods to Early Cognitive Decline",
+    "summary": "A large-scale study involving 200,000 participants found a strong correlation between ultra-processed food consumption and early onset dementia.",
+    "published_at": "2026-05-21T11:00:00Z",
+    "source": "The Guardian"
+  },
+  {
+    "id": 13,
+    "category": "health",
+    "title": "FDA Clears AI Tool for Early Pancreatic Cancer Detection",
+    "summary": "The FDA has cleared an AI diagnostic tool that detects pancreatic cancer from routine CT scans with 91% sensitivity.",
+    "published_at": "2026-05-20T08:45:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 14,
+    "category": "health",
+    "title": "New Gene Therapy Reverses Type 1 Diabetes in Trial",
+    "summary": "A clinical trial using CRISPR-based gene therapy has successfully eliminated insulin dependency in 12 of 15 Type 1 diabetes patients.",
+    "published_at": "2026-05-19T14:30:00Z",
+    "source": "The New York Times"
+  },
+  {
+    "id": 15,
+    "category": "health",
+    "title": "Daily Walking Shown to Reduce Stroke Risk by 30%",
+    "summary": "Researchers confirm that 7,000 steps per day is sufficient to reduce stroke risk by 30%, even without other lifestyle changes.",
+    "published_at": "2026-05-18T10:00:00Z",
+    "source": "Bloomberg"
+  },
+  {
+    "id": 16,
+    "category": "health",
+    "title": "Antibiotic-Resistant Infections Now Leading Cause of Death in South Asia",
+    "summary": "A new WHO report warns that antimicrobial resistance has overtaken malaria as the leading infectious cause of death across South Asia.",
+    "published_at": "2026-05-17T12:00:00Z",
+    "source": "BBC News"
+  },
+  {
+    "id": 17,
+    "category": "health",
+    "title": "Sleep Tracker Study Reveals True Cost of Insomnia",
+    "summary": "Data from 500,000 sleep tracker users shows chronic insomnia reduces life expectancy by an average of 4.7 years.",
+    "published_at": "2026-05-16T09:30:00Z",
+    "source": "The Guardian"
+  },
+  {
+    "id": 18,
+    "category": "health",
+    "title": "Breakthrough Drug Halts Progression of Alzheimer's",
+    "summary": "A new monoclonal antibody drug has shown unprecedented results in halting cognitive decline in early-stage Alzheimer's patients.",
+    "published_at": "2026-05-15T15:00:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 19,
+    "category": "health",
+    "title": "Microplastics Found in Human Heart Tissue for First Time",
+    "summary": "Scientists have detected microplastic particles in cardiac tissue samples, raising new concerns about long-term cardiovascular health risks.",
+    "published_at": "2026-05-14T11:15:00Z",
+    "source": "The New York Times"
+  },
+  {
+    "id": 20,
+    "category": "health",
+    "title": "NHS Launches AI-Powered Mental Health Triage System",
+    "summary": "The UK's National Health Service has rolled out an AI triage tool that reduces waiting times for mental health assessments by 60%.",
+    "published_at": "2026-05-13T08:30:00Z",
+    "source": "BBC News"
+  },
+  {
+    "id": 21,
+    "category": "finance",
+    "title": "Federal Reserve Holds Rates Steady Amid Inflation Concerns",
+    "summary": "The Federal Reserve kept interest rates unchanged at its May meeting, citing persistent core inflation above its 2% target.",
+    "published_at": "2026-05-22T10:30:00Z",
+    "source": "Bloomberg"
+  },
+  {
+    "id": 22,
+    "category": "finance",
+    "title": "Bitcoin Surpasses $150,000 for First Time",
+    "summary": "Bitcoin reached an all-time high of $150,000 following institutional inflows and growing adoption of spot ETFs.",
+    "published_at": "2026-05-21T07:45:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 23,
+    "category": "finance",
+    "title": "Goldman Sachs Reports Record Q1 Revenue",
+    "summary": "Goldman Sachs posted record first-quarter revenue of $18.5 billion, driven by a surge in M&A advisory and equities trading.",
+    "published_at": "2026-05-20T09:00:00Z",
+    "source": "The New York Times"
+  },
+  {
+    "id": 24,
+    "category": "finance",
+    "title": "EU Introduces Digital Euro for Retail Payments",
+    "summary": "The European Central Bank has launched a pilot of the digital euro, allowing citizens in 8 countries to make retail payments.",
+    "published_at": "2026-05-19T13:00:00Z",
+    "source": "The Guardian"
+  },
+  {
+    "id": 25,
+    "category": "finance",
+    "title": "Global IPO Market Rebounds Strongly in 2026",
+    "summary": "The global IPO market has raised $220 billion in H1 2026, surpassing the full-year total of 2025 and signaling investor confidence.",
+    "published_at": "2026-05-18T08:00:00Z",
+    "source": "Bloomberg"
+  },
+  {
+    "id": 26,
+    "category": "finance",
+    "title": "India Overtakes Japan as Third-Largest Economy",
+    "summary": "India's GDP has officially surpassed Japan's, making it the world's third-largest economy by nominal output.",
+    "published_at": "2026-05-17T10:45:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 27,
+    "category": "finance",
+    "title": "Hedge Funds Increase Bets Against Commercial Real Estate",
+    "summary": "Short interest in commercial real estate REITs has hit a five-year high as office vacancy rates remain elevated in major cities.",
+    "published_at": "2026-05-16T14:00:00Z",
+    "source": "The New York Times"
+  },
+  {
+    "id": 28,
+    "category": "finance",
+    "title": "Warren Buffett Steps Down as Berkshire Hathaway CEO",
+    "summary": "Warren Buffett has announced his retirement as CEO of Berkshire Hathaway, with Greg Abel set to take over in Q3 2026.",
+    "published_at": "2026-05-15T09:30:00Z",
+    "source": "Bloomberg"
+  },
+  {
+    "id": 29,
+    "category": "finance",
+    "title": "IMF Warns of Debt Crisis Risk in Emerging Markets",
+    "summary": "The IMF has issued a warning about sovereign debt sustainability in 14 emerging market economies amid rising dollar borrowing costs.",
+    "published_at": "2026-05-14T12:30:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 30,
+    "category": "finance",
+    "title": "Stripe Valued at $95 Billion in Secondary Market",
+    "summary": "Payment giant Stripe has seen its secondary market valuation climb to $95 billion ahead of its anticipated IPO later this year.",
+    "published_at": "2026-05-13T11:00:00Z",
+    "source": "The Guardian"
+  },
+  {
+    "id": 31,
+    "category": "sports",
+    "title": "Real Madrid Wins UEFA Champions League for 16th Time",
+    "summary": "Real Madrid defeated Manchester City 3-1 in the Champions League final, claiming a record-extending 16th European title.",
+    "published_at": "2026-05-22T22:00:00Z",
+    "source": "BBC News"
+  },
+  {
+    "id": 32,
+    "category": "sports",
+    "title": "Novak Djokovic Wins 25th Grand Slam Title at French Open",
+    "summary": "Djokovic defeated Carlos Alcaraz in five sets at Roland Garros, extending his own record for most Grand Slam singles titles.",
+    "published_at": "2026-05-21T17:30:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 33,
+    "category": "sports",
+    "title": "India Clinches ICC World Test Championship",
+    "summary": "India defeated Australia by an innings and 45 runs in the WTC Final at Lord's to claim the Test championship for the second time.",
+    "published_at": "2026-05-20T20:00:00Z",
+    "source": "The Guardian"
+  },
+  {
+    "id": 34,
+    "category": "sports",
+    "title": "NBA Finals: Golden State Warriors vs Boston Celtics",
+    "summary": "The Warriors and Celtics will face off in the NBA Finals for the second time in four years, with Game 1 scheduled for June 2.",
+    "published_at": "2026-05-19T08:00:00Z",
+    "source": "Bloomberg"
+  },
+  {
+    "id": 35,
+    "category": "sports",
+    "title": "World Athletics Record Broken in 100m Sprint",
+    "summary": "Letsile Tebogo set a new world record of 9.53 seconds in the 100m at the Diamond League meet in Zurich.",
+    "published_at": "2026-05-18T19:00:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 36,
+    "category": "sports",
+    "title": "Formula 1 Introduces Hydrogen-Hybrid Engine Rules for 2028",
+    "summary": "Formula 1 has confirmed its 2028 regulations will mandate hydrogen-hybrid powertrains, marking the sport's biggest technical shift in decades.",
+    "published_at": "2026-05-17T11:00:00Z",
+    "source": "BBC News"
+  },
+  {
+    "id": 37,
+    "category": "sports",
+    "title": "Lionel Messi Announces Retirement from Professional Football",
+    "summary": "Lionel Messi has announced he will retire from professional football at the end of the MLS season, ending a legendary 22-year career.",
+    "published_at": "2026-05-16T16:00:00Z",
+    "source": "The Guardian"
+  },
+  {
+    "id": 38,
+    "category": "sports",
+    "title": "2028 Los Angeles Olympics Ticket Sales Break Records",
+    "summary": "Ticket sales for the 2028 Los Angeles Summer Olympics have already surpassed the total sales of the 2024 Paris Games.",
+    "published_at": "2026-05-15T10:00:00Z",
+    "source": "The New York Times"
+  },
+  {
+    "id": 39,
+    "category": "sports",
+    "title": "Pakistan Super League Expands to 10 Teams",
+    "summary": "The Pakistan Cricket Board has approved expanding the PSL to 10 franchises starting from the 2027 season.",
+    "published_at": "2026-05-14T09:00:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 40,
+    "category": "sports",
+    "title": "Tiger Woods Makes Emotional Return at The Masters",
+    "summary": "Tiger Woods made a stunning return to competitive golf at Augusta, finishing inside the top 20 after a two-year injury absence.",
+    "published_at": "2026-05-13T14:00:00Z",
+    "source": "Bloomberg"
+  },
+  {
+    "id": 41,
+    "category": "entertainment",
+    "title": "Marvel's Avengers: Rebirth Breaks Opening Weekend Record",
+    "summary": "The latest Marvel installment grossed $420 million globally in its opening weekend, shattering the previous box office record.",
+    "published_at": "2026-05-22T08:00:00Z",
+    "source": "The Hollywood Reporter"
+  },
+  {
+    "id": 42,
+    "category": "entertainment",
+    "title": "Taylor Swift Announces Eras Tour Final Chapter",
+    "summary": "Taylor Swift has announced a final 30-date leg of the Eras Tour spanning Asia and South America before the tour concludes in December.",
+    "published_at": "2026-05-21T12:00:00Z",
+    "source": "Rolling Stone"
+  },
+  {
+    "id": 43,
+    "category": "entertainment",
+    "title": "Netflix Renews Stranger Things for Sixth and Final Season",
+    "summary": "Netflix has renewed Stranger Things for a sixth and final season, with production expected to begin in late 2026.",
+    "published_at": "2026-05-20T10:00:00Z",
+    "source": "Variety"
+  },
+  {
+    "id": 44,
+    "category": "entertainment",
+    "title": "Grammy Awards Introduces AI-Assisted Music Category",
+    "summary": "The Recording Academy has announced a new Grammy category for AI-assisted music production, effective from the 2027 ceremony.",
+    "published_at": "2026-05-19T15:00:00Z",
+    "source": "Billboard"
+  },
+  {
+    "id": 45,
+    "category": "entertainment",
+    "title": "Disney Acquires Legendary Entertainment for $12 Billion",
+    "summary": "Disney has completed its acquisition of Legendary Entertainment, adding the Godzilla and Dune franchises to its portfolio.",
+    "published_at": "2026-05-18T09:00:00Z",
+    "source": "The New York Times"
+  },
+  {
+    "id": 46,
+    "category": "entertainment",
+    "title": "Cannes Film Festival 2026 Palme d'Or Winner Announced",
+    "summary": "Iranian director Asghar Farhadi won the Palme d'Or at Cannes 2026 for his film 'The Long Goodbye', his third such honor.",
+    "published_at": "2026-05-17T20:00:00Z",
+    "source": "The Guardian"
+  },
+  {
+    "id": 47,
+    "category": "entertainment",
+    "title": "Spotify Crosses 800 Million Active Users",
+    "summary": "Spotify has announced it has surpassed 800 million monthly active users, with the majority of growth coming from Southeast Asia.",
+    "published_at": "2026-05-16T08:30:00Z",
+    "source": "Reuters"
+  },
+  {
+    "id": 48,
+    "category": "entertainment",
+    "title": "HBO's 'The Last of Us' Season 3 Begins Filming",
+    "summary": "Production has officially begun on Season 3 of The Last of Us, with the showrunners confirming it will adapt the second game's story.",
+    "published_at": "2026-05-15T11:00:00Z",
+    "source": "Variety"
+  },
+  {
+    "id": 49,
+    "category": "entertainment",
+    "title": "Beyoncé Breaks Record for Most Grammy Wins Ever",
+    "summary": "Beyoncé won four Grammy Awards at the 2026 ceremony, bringing her total to 38 and breaking her own all-time record.",
+    "published_at": "2026-05-14T22:00:00Z",
+    "source": "Billboard"
+  },
+  {
+    "id": 50,
+    "category": "entertainment",
+    "title": "Universal Studios Opens Wizarding World Expansion in Singapore",
+    "summary": "Universal Studios Singapore has unveiled a major expansion of its Wizarding World of Harry Potter, doubling the themed area in size.",
+    "published_at": "2026-05-13T10:00:00Z",
+    "source": "Bloomberg"
+  }
+]
